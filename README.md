@@ -1,5 +1,5 @@
 Paul Jordan
 
-I'm interested in using TOSCA and TMForum artifacts to deploy virtual network function software.
+I'm working to create a test environment to validate TOSCA processors.
 
 See my  [linkedIn Profile ](https://www.linkedin.com/in/paul-jordan-077b138/) for more background.
